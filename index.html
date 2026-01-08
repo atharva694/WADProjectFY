@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portfolio | First Year</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --bg: #0d1117;
+            --card: #161b22;
+            --text: #e6edf3;
+            --muted: #9ba3b4;
+            --accent: #58a6ff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: var(--accent);
+        }
+
+        header p {
+            margin-top: 10px;
+            color: var(--muted);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: var(--card);
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+            color: var(--accent);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .info-box {
+            background-color: #0d1117;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 3px solid var(--accent);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>First Year Student</h1>
+    <p>Personal Academic Website</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am a first-year undergraduate student with a strong interest in technology(Especially in Bio-Informatics) and learning.
+            Currently exploring core subjects and building a solid foundation for my academic and
+            professional journey.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Basic Information</h2>
+        <div class="info-grid">
+            <div class="info-box">
+                <strong>Name:</strong><br>
+                Sutar Atharva Prakash
+            </div>
+            <div class="info-box">
+                <strong>Year:</strong><br>
+                First Year
+            </div>
+            <div class="info-box">
+                <strong>Course:</strong><br>
+                Bachelor of Technology in AI & ML
+            </div>
+            <div class="info-box">
+                <strong>Institution:</strong><br>
+                Zeal Institute's, Zeal College of Engineering and Research.
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Skills & Interests</h2>
+        <p>
+            Basic programming concepts, problem solving, web fundamentals,
+            and an interest in understanding how software systems work.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Goals</h2>
+        <p>
+            To strengthen technical fundamentals, participate in academic projects,
+            and gradually build skills required for advanced engineering studies.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 | @tharva
+</footer>
+
+</body>
+</html>
